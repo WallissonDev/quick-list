@@ -1,0 +1,14 @@
+
+#fatherContainer{
+    margin: auto;
+    max-width: 627px;
+}
+
+#headerContainer{
+    
+    padding-block: 2rem;
+    & a{
+        display: block;
+        margin-block: 1rem;
+    }
+}

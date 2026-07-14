@@ -1,0 +1,10 @@
+#headerMain{
+    display: flex;
+    justify-content: center;
+    margin-block: 2rem 5rem;
+    color: var(--content-secondary);
+
+    & img{
+        padding-inline: 1rem;
+    }
+}

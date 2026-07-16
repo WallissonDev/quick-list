@@ -152,3 +152,9 @@ input[type="checkbox"]:checked + p{
         opacity: 0;
     }
 }
+
+@media (width <= 80rem){
+    body{
+        margin: 1rem;
+    }
+}

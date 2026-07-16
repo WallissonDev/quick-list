@@ -32,3 +32,12 @@ body{
     --paragraph: medium 1rem/20px var(--ff-base);
     --link: normal 0.75rem/16px var(--ff-base);
 }
+
+@media (width <=80rem){
+    :root{
+    --title: bold 1rem/32px var(--ff-base);
+    --label: normal .75rem/20px var(--ff-base);
+    --paragraph: medium .75rem/20px var(--ff-base);
+    --link: normal 0.50rem/16px var(--ff-base);
+    }
+}

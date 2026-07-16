@@ -106,3 +106,30 @@
 input[type="checkbox"]:checked + p{
     text-decoration: line-through;
 }
+
+#itemRemoved{
+    display: flex;
+    align-items: center;
+    background: var(--color-danger);
+    color: white;
+    padding: 1rem;
+    margin-top: 1rem;
+    border-radius: 1rem;
+
+    & img{
+        padding-right: 1rem;
+    }
+
+    & p{
+        margin-right: auto;
+    }
+
+    & button{
+        all: unset;
+        cursor: pointer;
+        margin-right: .25rem;
+        border: none;
+        background-color: none;
+        
+       }
+}

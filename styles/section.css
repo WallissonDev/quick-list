@@ -116,6 +116,8 @@ input[type="checkbox"]:checked + p{
     margin-top: 1rem;
     border-radius: 1rem;
 
+    animation: popUp 2s ease-in-out forwards;
+
     & img{
         padding-right: 1rem;
     }
@@ -132,4 +134,21 @@ input[type="checkbox"]:checked + p{
         background-color: none;
         
        }
+}
+
+@keyframes popUp{
+    0%{
+        transform: translateY(30px);
+        opacity: 0;
+    }
+
+    66%{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+
+    100%{
+        transform: translateY(30px);
+        opacity: 0;
+    }
 }

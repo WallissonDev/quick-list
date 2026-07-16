@@ -8,7 +8,13 @@ const fatherContainer = document.getElementById("fatherContainer")
 
 // Create a item on click in button
 addItemButton.addEventListener("click", (eventLog) => {
-    createItemInContainer(addItemInput.value)
+    if ( addItemInput.value != "") {
+        createItemInContainer(addItemInput.value)
+        console.log(addItemInput.value.length)
+    } else{
+        window.alert("Nenhum item adicionado!")
+    }
+    
 })
 
 // Remove the item list when the button is clicked.
@@ -83,7 +89,7 @@ function removeWarningByTime(){
     if (itemRemoved) {
             setTimeout(() => {
         itemRemoved.remove();
-        }, 2000);
+        }, 3000);
     } 
 }
 
